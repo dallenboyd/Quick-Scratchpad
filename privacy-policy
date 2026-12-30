@@ -1,0 +1,33 @@
+# Privacy Policy for Quick Scratchpad
+
+**Last Updated:** December 30, 2026
+
+Quick Scratchpad ("we", "our", or "the extension") respects your privacy and is designed to keep your notes secure and under your control. This Privacy Policy explains what data the extension accesses, how it is used, and how it is stored.
+
+## 1. Information We Access and Collect
+To provide cloud syncing and privacy features across your browser sessions, Quick Scratchpad processes the following minimal data:
+- **Browser Profile Identifier & Email (`chrome.identity`):** When used in Google Chrome, the extension reads your active Google Chrome profile ID and email address solely to link your notes to your profile and display your masked email in the sidebar footer. In browsers without a signed-in Chrome profile (such as Opera, Microsoft Edge, or Guest Mode), a generic local identifier is used instead.
+- **User Notes (`notes`):** The note titles and text content you type into the scratchpad.
+- **Local Extension Preferences (`chrome.storage.local`):** Your optional 4-digit extension PIN and Streamer Blur Mode toggle state.
+
+## 2. How We Use Your Information
+We use this information strictly to operate the core functionality of Quick Scratchpad:
+- To save, retrieve, and sync your notes across browser sessions.
+- To mask your email address on screen and enforce your optional 4-digit PIN lock and Streamer Blur Mode.
+- **No Advertising or Tracking:** We do not sell, rent, trade, or share your email address, profile ID, or note content with any third parties, advertisers, or data brokers.
+
+## 3. Data Storage and Security
+- **Cloud Database:** Your notes are stored in Google Firebase (Cloud Firestore) over encrypted HTTPS connections.
+- **Local Storage:** Your 4-digit extension PIN and blur preference are stored locally on your device via `chrome.storage.local` and are never uploaded to external servers.
+- **Data Deletion:** You can delete any individual note at any time using the **Delete** button inside the extension, or export your notes as `.txt` files before removing them.
+
+## 4. Permissions Justification
+- `storage`: Saves your local PIN lock and Streamer Blur preferences on your device.
+- `identity` & `identity.email`: Identifies your browser profile so your notes sync automatically without requiring a separate password.
+- `host_permissions` (`*.googleapis.com`): Connects securely to Google Firebase Authentication and Cloud Firestore to sync your notes.
+
+## 5. Changes to This Policy
+We may update this Privacy Policy from time to time to reflect extension updates. Any changes will be posted on this page with an updated date.
+
+## 6. Contact
+If you have questions about this Privacy Policy or your data, please open an issue on our [GitHub Repository](https://github.com).

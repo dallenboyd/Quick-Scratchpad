@@ -2,9 +2,8 @@
 
 A fast, lightweight, and privacy-focused multi-note pad built right into your browser toolbar. Create, rename, and cloud-sync multiple notes automatically, obscure sensitive text while streaming, and export any note as a `.txt` file.
 
-🌐 **Official Website:** https://web.app  
-🛠️ **Support & FAQ:** https://web.app  
-🔒 **Privacy Policy:** [PRIVACY.md](PRIVACY.md)
+🌐 **Official Website:** https://quick-scratchpad.web.app/  
+🔒 **Privacy Policy:** [PRIVACY.md](privacy-policy)
 
 ---
 
